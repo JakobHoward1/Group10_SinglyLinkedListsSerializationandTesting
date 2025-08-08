@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|solutionrelative:user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\serializationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|solutionrelative:serializationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F477EA49-2453-4D52-9307-D331DF76FF8D}|..\\Test_Assignment_3_1\\Test_Assignment_3_1.csproj|c:\\users\\jakob\\onedrive\\desktop\\assignment_3_skeleton_done\\assignment_3_skeleton\\test_assignment_3_1\\linkedlisttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\sll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|solutionrelative:sll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\linkedlistadt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40A29F8-F6D6-497D-89D6-970CBC8CF0CF}|Assignment_3_skeleton.csproj|solutionrelative:linkedlistadt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\Test_Assignment_3_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1431099526:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:542752619:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LinkedListTests.cs",
+              "DocumentMoniker": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "RelativeDocumentMoniker": "..\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "ToolTip": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "RelativeToolTip": "..\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T01:31:07.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Test_Assignment_3_1.csproj",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\Test_Assignment_3_1.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\Test_Assignment_3_1.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\Test_Assignment_3_1.csproj",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\Test_Assignment_3_1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-07T11:39:24.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LinkedListTests.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAkwMEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:49:17.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SerializationTests.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Administrator\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:49:25.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:48:59.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:48:40.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SerializationHelper.cs",
+              "DocumentMoniker": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\SerializationHelper.cs",
+              "RelativeDocumentMoniker": "SerializationHelper.cs",
+              "ToolTip": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\SerializationHelper.cs",
+              "RelativeToolTip": "SerializationHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:48:16.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LinkedListADT.cs",
+              "DocumentMoniker": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\LinkedListADT.cs",
+              "RelativeDocumentMoniker": "LinkedListADT.cs",
+              "ToolTip": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\LinkedListADT.cs",
+              "RelativeToolTip": "LinkedListADT.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAUwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:42:06.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SerializationTests.cs",
+              "DocumentMoniker": "C:\\Users\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs",
+              "ToolTip": "C:\\Users\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\SerializationTests.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T00:35:16.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SLL.cs",
+              "DocumentMoniker": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\SLL.cs",
+              "RelativeDocumentMoniker": "SLL.cs",
+              "ToolTip": "C:\\Users\\jakob\\OneDrive\\Desktop\\Assignment_3_skeleton_Done\\Assignment_3_skeleton\\Assignment_3_skeleton\\SLL.cs",
+              "RelativeToolTip": "SLL.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAkwPwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T00:33:50.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LinkedListTests.cs",
+              "DocumentMoniker": "C:\\Users\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "ToolTip": "C:\\Users\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\harkaur\\Downloads\\Assignment_3_skeleton\\Assignment_3_skeleton\\Test_Assignment_3_1\\LinkedListTests.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T00:33:53.057Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
